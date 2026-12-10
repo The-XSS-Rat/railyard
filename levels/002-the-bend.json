@@ -1,0 +1,18 @@
+{
+  "id": "002-the-bend",
+  "name": "The Bend",
+  "width": 8,
+  "height": 6,
+  "fixed": [
+    { "x": 0, "y": 1, "piece": "EW" },
+    { "x": 1, "y": 2, "piece": "NS" },
+    { "x": 2, "y": 3, "piece": "EW" },
+    { "x": 3, "y": 3, "piece": "EW" },
+    { "x": 4, "y": 3, "piece": "EW", "station": "red" }
+  ],
+  "trains": [
+    { "id": "t1", "color": "red", "x": 0, "y": 1, "heading": "E", "departTick": 0 }
+  ],
+  "pieceBudget": 3,
+  "maxTicks": 40
+}

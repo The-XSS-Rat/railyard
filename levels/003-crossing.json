@@ -1,0 +1,28 @@
+{
+  "id": "003-crossing",
+  "name": "Crossing",
+  "width": 9,
+  "height": 7,
+  "fixed": [
+    { "x": 0, "y": 3, "piece": "EW" },
+    { "x": 1, "y": 3, "piece": "EW" },
+    { "x": 2, "y": 3, "piece": "EW" },
+    { "x": 3, "y": 3, "piece": "EW" },
+    { "x": 5, "y": 3, "piece": "EW" },
+    { "x": 6, "y": 3, "piece": "EW" },
+    { "x": 7, "y": 3, "piece": "EW" },
+    { "x": 8, "y": 3, "piece": "EW", "station": "red" },
+    { "x": 4, "y": 0, "piece": "NS" },
+    { "x": 4, "y": 1, "piece": "NS" },
+    { "x": 4, "y": 2, "piece": "NS" },
+    { "x": 4, "y": 4, "piece": "NS" },
+    { "x": 4, "y": 5, "piece": "NS" },
+    { "x": 4, "y": 6, "piece": "NS", "station": "blue" }
+  ],
+  "trains": [
+    { "id": "t1", "color": "red", "x": 0, "y": 3, "heading": "E", "departTick": 0 },
+    { "id": "t2", "color": "blue", "x": 4, "y": 0, "heading": "S", "departTick": 3 }
+  ],
+  "pieceBudget": 2,
+  "maxTicks": 40
+}

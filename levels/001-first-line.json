@@ -1,0 +1,19 @@
+{
+  "id": "001-first-line",
+  "name": "First Line",
+  "width": 8,
+  "height": 5,
+  "fixed": [
+    { "x": 0, "y": 2, "piece": "EW" },
+    { "x": 1, "y": 2, "piece": "EW" },
+    { "x": 2, "y": 2, "piece": "EW" },
+    { "x": 5, "y": 2, "piece": "EW" },
+    { "x": 6, "y": 2, "piece": "EW" },
+    { "x": 7, "y": 2, "piece": "EW", "station": "red" }
+  ],
+  "trains": [
+    { "id": "t1", "color": "red", "x": 0, "y": 2, "heading": "E", "departTick": 0 }
+  ],
+  "pieceBudget": 3,
+  "maxTicks": 30
+}

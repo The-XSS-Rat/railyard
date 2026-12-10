@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Railyard: lay track and signals, route every train home without a crash." />
+    <title>Railyard</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Railyard</h1>
+      <label class="picker">
+        <span>Level</span>
+        <select id="level-select" aria-label="Level"></select>
+      </label>
+      <span id="pieces" class="pill">Pieces used: 0 / 0</span>
+    </header>
+
+    <main>
+      <section id="board-wrap" class="board-wrap">
+        <canvas id="board" aria-label="Railyard puzzle board"></canvas>
+      </section>
+
+      <section class="controls">
+        <button id="play" type="button" class="primary">Play</button>
+        <button id="step" type="button">Step</button>
+        <button id="reset" type="button">Reset</button>
+        <p id="status" class="status" role="status" aria-live="polite" data-state="editing">Loading...</p>
+      </section>
+
+      <p class="help">
+        Left-click: cycle track piece &middot; Right-click: clear &middot; Shift-click: cycle signal (none, red, green).
+        Editing locks while a run is in progress.
+      </p>
+    </main>
+
+    <noscript>Railyard needs JavaScript to run.</noscript>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
